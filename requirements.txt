@@ -1,5 +1,5 @@
 accelerate==1.6.0
-diffusers==0.33.0
+diffusers==0.38.0
 transformers==4.48.0
 PyQt5
 Pillow==9.4.0
